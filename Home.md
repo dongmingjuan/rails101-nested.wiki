@@ -28,5 +28,7 @@ Welcome to the rails101-nested wiki!
 
 `app/views/groups/new.html.erb`
 
+```
 <%= form_for(@post, url: posts_path(group_id: @group.id)) do |f| %>
+```
 
